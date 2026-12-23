@@ -1,0 +1,3 @@
+username,nome_apresentacao,data_criacao,ultima_utilizacao
+joao_sarreira,joao,2026-12-23T19:57:29.934263,2026-12-23T20:00:52.729105
+ana,ana,2026-12-23T20:00:57.984326,2026-12-23T20:02:56.076872
